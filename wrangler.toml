@@ -1,0 +1,6 @@
+name = "sakha-proxy"
+main = "src/worker.js"
+compatibility_date = "2024-07-04"
+
+[observability]
+enabled = true
