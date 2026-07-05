@@ -1,0 +1,7 @@
+{
+  "type": "module",
+  "scripts": {
+    "check": "node --check src/worker.js && node test/worker-smoke.mjs",
+    "test": "node test/worker-smoke.mjs"
+  }
+}
